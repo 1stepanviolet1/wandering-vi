@@ -1,0 +1,20 @@
+{
+  "name": "wandering-vi",
+  "version": "1.0.0",
+  "description": "RPG 2d-платформер с боями",
+  "homepage": "https://github.com/1stepanviolet1/wandering-vi#readme",
+  "bugs": {
+    "url": "https://github.com/1stepanviolet1/wandering-vi/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/1stepanviolet1/wandering-vi.git"
+  },
+  "license": "CC0-1.0",
+  "author": "1stepanviolet1",
+  "type": "module",
+  "main": "./src/js/indes.js",
+  "scripts": {
+    "start": "node ./src/js/index.js"
+  }
+}
