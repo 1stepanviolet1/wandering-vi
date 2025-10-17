@@ -1,0 +1,62 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "D:/soft/web/wandering-vi/assets/maps/test1.tmj",
+    "expandedProjectPaths": [
+        "tilesets",
+        "."
+    ],
+    "file.lastUsedOpenFilter": "Все файлы (*)",
+    "fileStates": {
+        "D:/soft/web/wandering-vi/assets/maps/test1.tmj": {
+            "scale": 0.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 947,
+                "y": 707
+            }
+        },
+        "tilesets/T_Tile_Stone_01_4096_S.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.015625,
+            "scaleInEditor": 0.25
+        },
+        "tilesets/dirt 1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "tilesets/rock 2.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.5,
+            "scaleInEditor": 1
+        },
+        "tilesets/test-atlas.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "tilesets/tiles.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "D:/soft/web/wandering-vi/assets/textures",
+    "map.height": 45,
+    "map.lastUsedFormat": "json",
+    "map.width": 60,
+    "openFiles": [
+        "D:/soft/web/wandering-vi/assets/maps/test1.tmj",
+        "tilesets/test-atlas.tsx",
+        "tilesets/tiles.tsx"
+    ],
+    "project": "wandering-vi.tiled-project",
+    "recentFiles": [
+        "tilesets/tiles.tsx",
+        "tilesets/test-atlas.tsx",
+        "D:/soft/web/wandering-vi/assets/maps/test1.tmj",
+        "tilesets/T_Tile_Stone_01_4096_S.tsx",
+        "tilesets/dirt 1.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx"
+}
